@@ -6,6 +6,7 @@ import movies_data from "./data/movies";
 import MovieCard from "./components/MovieCard";
 import MovieModal from "./components/MovieModal";
 
+
 function App() {
   // State for selected movie
   const [selectedMovie, setSelectedMovie] = useState(null);
@@ -67,5 +68,6 @@ function App() {
     </>
   );
 }
+
 
 export default App;

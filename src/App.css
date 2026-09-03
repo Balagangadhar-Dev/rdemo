@@ -96,101 +96,101 @@ h2 {
 
 
 
-.modal{
+.modal {
 
-position:fixed;
+  position: fixed;
 
-left:0;
+  left: 0;
 
-top:0;
+  top: 0;
 
-width:100%;
+  width: 100%;
 
-height:100%;
+  height: 100%;
 
-background:rgba(0,0,0,.85);
+  background: rgba(0, 0, 0, .85);
 
-display:flex;
+  display: flex;
 
-justify-content:center;
+  justify-content: center;
 
-align-items:center;
+  align-items: center;
 
-z-index:100;
-
-}
-
-.modal-content{
-
-background:#222;
-
-width:70%;
-
-max-width:900px;
-
-padding:30px;
-
-border-radius:10px;
-
-position:relative;
-
-max-height:90vh;
-
-overflow-y:auto;
+  z-index: 100;
 
 }
 
-.banner{
+.modal-content {
 
-width:100%;
+  background: #222;
 
-height:450px;
+  width: 70%;
 
-object-fit:cover;
+  max-width: 900px;
 
-border-radius:10px;
+  padding: 30px;
 
-margin-bottom:20px;
+  border-radius: 10px;
 
-}
+  position: relative;
 
-.close{
+  max-height: 90vh;
 
-position:absolute;
-
-right:20px;
-
-top:15px;
-
-font-size:40px;
-
-cursor:pointer;
+  overflow-y: auto;
 
 }
 
-.watch{
+.banner {
 
-display:inline-block;
+  width: 100%;
 
-margin-top:20px;
+  height: 450px;
 
-padding:12px 25px;
+  object-fit: cover;
 
-background:#e50914;
+  border-radius: 10px;
 
-color:white;
-
-text-decoration:none;
-
-border-radius:5px;
-
-font-weight:bold;
+  margin-bottom: 20px;
 
 }
 
-.watch:hover{
+.close {
 
-background:#ff1e2d;
+  position: absolute;
+
+  right: 20px;
+
+  top: 15px;
+
+  font-size: 40px;
+
+  cursor: pointer;
+
+}
+
+.watch {
+
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 12px 25px;
+
+  background: #e50914;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 5px;
+
+  font-weight: bold;
+
+}
+
+.watch:hover {
+
+  background: #ff1e2d;
 
 }
 
